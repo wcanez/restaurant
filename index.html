@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subhiksham - The Tiffin Club</title>
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav w-100 align-items-center justify-content-between">
+                    <div class="d-flex flex-column flex-lg-row align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="#about">Our Story</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    </div>
+
+                    <a class="navbar-brand order-1 order-lg-2" href="#">
+                        <div class="brand-logo">
+                            <div class="logo-icon">
+                                <svg width="50" height="30" viewBox="0 0 50 30" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M25 28V10M25 28L15 12M25 28L35 12M25 28L7 18M25 28L43 18M25 28L2 25M25 28L48 25"
+                                        stroke="#C39D63" stroke-width="1.2" stroke-linecap="round" />
+                                    <path d="M25 28L10 14M25 28L40 14M25 28L4 21M25 28L46 21" stroke="#C39D63"
+                                        stroke-width="0.8" opacity="0.6" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-year">20</span>
+                                <span class="logo-name">SUBHIKSHAM <br>The Tiffin Club</span>
+                                <span class="logo-year">26</span>
+                            </div>
+                        </div>
+                    </a>
+
+                    <div class="d-flex flex-column flex-lg-row align-items-center order-2 order-lg-3">
+                        <li class="nav-item">
+                            <a href="login.php" class="btn btn-gold ms-lg-4 mt-3 mt-lg-0"> Login </a>
+                        </li>
+                    </div>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container-fluid px-lg-5" style="position: relative; z-index: 2;">
+            <div class="hero-content-wrapper d-flex align-items-center justify-content-between">
+                <!-- Left: Find Us Info -->
+                <div class="hero-contact d-none d-lg-block reveal">
+                    <span class="contact-label">/ FIND US</span>
+                    <p class="contact-details mt-4">
+                        Ayyapuram East, Near Vitoria Collage,<br>
+                        Puthur, Malampuzha 100 Feet Road, 678001<br>
+                        Palakkad, Kerala,
+                    </p>
+                </div>
+
+                <!-- Center: Main Hero Text -->
+                <div class="reveal text-center mx-auto">
+                    <h1 class="hero-title mb-4">GOOD TIMES GREAT TASTES</h1>
+                </div>
+
+                <!-- Right: Rotating Badge -->
+                <div class="hero-badge-container d-none d-lg-block reveal">
+                    <a href="#reservation" class="reserve-badge text-decoration-none">
+                        <svg class="badge-text" viewBox="0 0 100 100" width="180" height="180">
+                            <defs>
+                                <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+                            </defs>
+                            <text fill="#ffffff">
+                                <textPath xlink:href="#circlePath" letter-spacing="0.1em">
+                                    • RESERVE YOUR TABLE • RESERVE YOUR TABLE •
+                                </textPath>
+                            </text>
+                        </svg>
+                        <div class="badge-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="10" y="10" width="15" height="15" stroke="#C39D63" stroke-width="1" />
+                                <rect x="15" y="15" width="15" height="15" stroke="#C39D63" stroke-width="1" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Intro Banner Section -->
+    <section class="intro-banner reveal">
+        <div class="container text-center">
+            <div class="banner-icon mb-4">
+                <svg width="80" height="40" viewBox="0 0 50 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M25 28V10M25 28L15 12M25 28L35 12M25 28L7 18M25 28L43 18M25 28L2 25M25 28L48 25"
+                        stroke="#C39D63" stroke-width="0.8" stroke-linecap="round" opacity="0.6" />
+                </svg>
+            </div>
+            <h2 class="banner-quote mb-4">HEALTHY FOOD IS FOR EVERYONE <br> 
+                COLLECTS BEAUTIFUL MOMENTS AND HAPPY FAMILY </h2>
+            <p class="banner-script">For the best memories</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal">
+                    <span class="section-subtitle">Chef's</span>
+                    <h2 class="mb-4">Only the Finest Food & <br> Great Service</h2>
+                    <p class="mb-5 pe-lg-5">
+                        Subhiksham - The Tiffin Club is a popular pure vegetarian restaurant in Palakkad,
+                        known for its authentic South Indian tiffins and traditional morning fare. 
+                        It is highly frequented for classic breakfast and evening dishes.
+                    </p>
+                    <div class="row g-4 mb-5">
+                        <div class="col-sm-6">
+                            <h5 class="fs-4 mb-3">Exquisite Taste</h5>
+                            <p class="small mb-0">They emphasize traditional, health-conscious cooking.</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <h5 class="fs-4 mb-3">Fine Ambiance</h5>
+                            <p class="small mb-0">It offers a clean, family-friendly ambiance ideal for traditional vegetarian dining.</p>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-gold">Read More</a>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <div class="about-image-wrapper">
+                        <div class="img-styled main-img">
+                            <img src="images/title.jpg" alt="Chef Portrait" class="img-fluid">
+                        </div>
+                        <div class="img-styled floating-img d-none d-md-block">
+                            <img src="images/hotel.jpg" alt="Interior" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Goals & History Section -->
+    <section id="history" class="py-section overflow-hidden">
+        <div class="container position-relative">
+            <span class="cuisine-bg-text">CUISINE</span>
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 reveal position-relative" style="z-index: 2;">
+                    <h2 class="history-title mb-4">OUR GOALS & HISTORY</h2>
+                    <p class="mb-5 pe-lg-5 opacity-75">
+                        This is newly launched restaurant, were we serve pure vegetarian South Indian food 
+                        with Heritage-inspired open kitchen. Our goal is to make customer satisfy their needs 
+                        and be healthy with our beautiful memories.
+                    </p>
+                    <a href="#" class="btn btn-outline-gold">READ MORE</a>
+                </div>
+                <div class="col-lg-6 reveal">
+                    <div class="history-image-wrapper">
+                        <div class="img-styled history-main-img">
+                            <img src="images/food.jpg" alt="Fine Dining" class="img-fluid">
+                        </div>
+                        <div class="img-styled arched-img d-none d-md-block">
+                            <img src="images/tea.jpg" alt="Tea" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collage Section -->
+    <section id="collage" class="collage-section p-0 position-relative overflow-hidden">
+        <!-- Background Video -->
+        <div class="video-background">
+            <video autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=1000&auto=format&fit=crop">
+                <source
+                    src="https://player.vimeo.com/external/494191314.hd.mp4?s=510803533fd00c92e92c207d58a5c68b7245b955&profile_id=175"
+                    type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="container py-section position-relative" style="z-index: 2;">
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-3 col-6 reveal">
+                    <div class="collage-item">
+                        <img src="images/fried rice.png"
+                            alt="Fried Rice" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 reveal">
+                    <div class="collage-item">
+                        <img src="images/veg noodles.png"
+                            alt="Veg Noodles" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 reveal">
+                    <div class="collage-item">
+                        <img src="images/idly.png"
+                            alt="Idli" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 reveal">
+                    <div class="collage-item">
+                        <img src="images/puttu.png"
+                            alt="Puttu" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+<section id="menu" class="bg-surface py-section">
+    <div class="container reveal">
+
+        <div class="text-center mb-5">
+            <span class="section-subtitle">Discover</span>
+            <h2 class="mb-5">Our Menu Highlights</h2>
+        </div>
+
+        <!-- First Row: Homemade Specials + Rice & Noodles -->
+        <div class="row g-5 mb-5">
+
+            <!-- Homemade Specials -->
+            <div class="col-md-6">
+                <h3 class="serif-font fs-2 mb-4">Homemade Specials</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Vada</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">18</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Idli Set</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">50</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Plain Roast</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">70</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Ghee Roast</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">80</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Masala Dosa</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">90</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Puttu Kadalai</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">70</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Poori Masala</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">80</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Channa Bhatura</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">95</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rice & Noodles -->
+            <div class="col-md-6">
+                <h3 class="serif-font fs-2 mb-4">Rice & Noodles</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Fried Rice</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">121</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Noodles</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">126</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Sambhar Rice</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">85</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Veg Biriyani</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">129</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Second Row: Breads & Curries + Drinks -->
+        <div class="row g-5">
+
+            <!-- Breads & Curries -->
+            <div class="col-md-6">
+                <h3 class="serif-font fs-2 mb-4">Breads & Curries</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Porotta Kuruma</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">85</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Chapathi Kuruma</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">80</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Paneer Butter Masala</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">199</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="col-md-6">
+                <h3 class="serif-font fs-2 mb-4">Drinks</h3>
+
+                <div class="menu-item">
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Tea</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">15</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Coffee</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">20</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Horlicks/Boost</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">30</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Lime Juice</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">30</span>
+                    </div>
+
+                    <div class="menu-item-header">
+                        <h4 class="menu-item-name">Mint Juice</h4>
+                        <div class="menu-item-dots"></div>
+                        <span class="menu-item-price">40</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-11 reveal">
+                    <div class="row g-0 reservation-box">
+                        <div class="col-lg-6 d-none d-lg-block">
+                            <div class="reservation-img">
+                                <img src="images/interior.jpg" alt="Reservation" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-lg-6 p-4 p-lg-5 d-flex flex-column justify-content-center">
+                            <span class="section-subtitle mb-3">Reservation</span>
+                            <h2 class="mb-2" style="font-size: 3rem;">Book A Table</h2>
+                            <p class="small mb-4">*Reservations recommended</p>
+
+                            <form id="reserveForm" class="row g-4">
+                                <div class="col-md-6">
+                                    <input type="text" name="name" class="form-control" placeholder="Full Name"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" name="email" class="form-control" placeholder="Email Address"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" name="phone" class="form-control" placeholder="Phone Number"
+                                        required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="number" name="guests" class="form-control" placeholder="Guests"
+                                        required>
+                                </div>
+                                <div class="col-12">
+                                    <input type="date" name="date" class="form-control" required>
+                                </div>
+                                <div class="col-12 mt-5">
+                                    <button type="submit" class="btn btn-gold w-100">Confirm Booking</button>
+                                </div>
+                            </form>
+                            <div id="reserveMsg" class="mt-3"></div>
+
+                            <p class="mt-5 small text-center opacity-50">
+                                Book private dining & banquet rooms
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4 text-center text-lg-start">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <p class="footer-text">T. +91 070122 30093<br>E. @subhiksham.thetiffinclub</p>
+                    <div class="mt-4 d-flex justify-content-center justify-content-lg-start gap-4">
+                        <a href="#" class="footer-social">INSTAGRAM</a>
+                        <a href="#" class="footer-social">FACEBOOK</a>
+                        <a href="#" class="footer-social">PINTEREST</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <a href="#" class="navbar-brand mb-4 d-inline-block">
+                        <div class="brand-logo small footer-logo">
+                            <div class="logo-icon">
+                                <svg width="50" height="30" viewBox="0 0 50 30" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M25 28V10M25 28L15 12M25 28L35 12M25 28L7 18M25 28L43 18M25 28L2 25M25 28L48 25"
+                                        stroke="#C39D63" stroke-width="1.2" stroke-linecap="round" />
+                                    <path d="M25 28L10 14M25 28L40 14M25 28L4 21M25 28L46 21" stroke="#C39D63"
+                                        stroke-width="0.8" opacity="0.6" stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-year">20</span>
+                                <span class="logo-name">SUBHIKSHAM <br>The Tiffin Club</span>
+                                <span class="logo-year">26</span>
+                            </div>
+                        </div>
+                    </a><br><br>
+                    <p class="small mt-4">
+                        HEALTHY FOOD IS FOR EVERYONE <br> COLLECTS BEAUTIFUL MOMENTS AND HAPPY FAMILY <br>
+                        Crafting culinary excellence since 2026.
+                    </p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <h5 class="footer-title">Location & Hours</h5>
+                    <p class="footer-text"> Ayyapuram East, Near Vitoria Collage,<br>
+                        Puthur, Malampuzha 100 Feet Road, 678001<br>
+                        Palakkad, Kerala,<br>Everyday : From 6.00 am To 11.00 pm</p>
+                </div>
+            </div>
+            <div class="row mt-5 pt-5 border-top border-secondary opacity-10">
+                <div class="col-12 text-center">
+                    <p class="small mb-0">&copy; 2026 QODE INTERACTIVE, ALL RIGHTS RESERVED</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Form -->
+    <div class="modal fade" id="bookModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title serif-font fs-3">Book Your Table</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body pt-4">
+                    <form id="modalForm" class="row g-4">
+                        <div class="col-12">
+                            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="col-12">
+                            <input type="email" name="email" class="form-control" placeholder="Email Address" required>
+                        </div>
+                        <div class="col-12">
+                            <input type="text" name="phone" class="form-control" placeholder="Phone Number" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea name="message" class="form-control" placeholder="Special Requirements"
+                                rows="3"></textarea>
+                        </div>
+                        <div class="col-12 mt-5">
+                            <button type="submit" class="btn btn-gold w-100">Send Request</button>
+                        </div>
+                    </form>
+                    <div id="modalMsg" class="mt-3 text-center"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar scroll effect
+        $(window).scroll(function () {
+            if ($(this).scrollTop() > 50) {
+                $('.navbar').addClass('scrolled');
+            } else {
+                $('.navbar').removeClass('scrolled');
+            }
+        });
+
+        // Scroll Effects
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 100) {
+                    reveals[i].classList.add("active");
+                }
+            }
+
+            // Collage Parallax effect
+            var scrollPos = window.pageYOffset;
+            var collageItems = document.querySelectorAll('.collage-item img');
+            collageItems.forEach(function (img) {
+                var parent = img.parentElement;
+                var parentRect = parent.getBoundingClientRect();
+                var parentTop = parentRect.top + scrollPos;
+                var parentHeight = parentRect.height;
+                var viewportHeight = window.innerHeight;
+
+                // Check if element is in viewport
+                if (parentRect.top < viewportHeight && parentRect.bottom > 0) {
+                    // Calculate relative scroll position within the section
+                    var offset = (window.innerHeight + scrollPos - parentTop) / (viewportHeight + parentHeight);
+                    var move = (offset - 0.5) * 40; // Adjust for intensity
+                    img.style.transform = 'translateY(' + move + 'px) scale(1.1)';
+                }
+            });
+        }
+        window.addEventListener("scroll", reveal);
+        $(document).ready(reveal);
+
+        // AJAX Form Submission
+        $(document).ready(function () {
+            $('#reserveForm, #modalForm').on('submit', function (e) {
+                e.preventDefault();
+                const form = $(this);
+                const msgDiv = form.attr('id') === 'reserveForm' ? $('#reserveMsg') : $('#modalMsg');
+                const submitBtn = form.find('button[type="submit"]');
+
+                submitBtn.prop('disabled', true).text('Processing...');
+
+                $.ajax({
+                    url: 'process_reservation.php',
+                    type: 'POST',
+                    data: form.serialize(),
+                    dataType: 'json',
+                    success: function (response) {
+                        if (response.success) {
+                            msgDiv.html('<div class="alert alert-success mt-2">' + response.message + '</div>');
+                            form[0].reset();
+                            if (form.attr('id') === 'modalForm') {
+                                setTimeout(() => {
+                                    $('#bookModal').modal('hide');
+                                    msgDiv.empty();
+                                }, 2000);
+                            }
+                        } else {
+                            msgDiv.html('<div class="alert alert-danger mt-2">' + response.message + '</div>');
+                        }
+                    },
+                    error: function () {
+                        msgDiv.html('<div class="alert alert-danger mt-2">Error processing request. Please try again.</div>');
+                    },
+                    complete: function () {
+                        submitBtn.prop('disabled', false).text(form.attr('id') === 'reserveForm' ? 'Confirm Booking' : 'Send Request');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
